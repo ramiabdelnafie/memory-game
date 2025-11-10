@@ -1,0 +1,13 @@
+.App {
+  text-align: center;
+  background: #f9fafb;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
